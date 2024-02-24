@@ -7,4 +7,4 @@ This wiki will contains mostly informations about technologies we use inside Sha
 
 Shared-Science will be a server living inside a subnet where we can spawn jobs. The SSServer will be the only external access point to it. All requests must be proxied through this.
 
-![image](https://github.com/Dref360/shared-science/assets/8976546/c0ee3c9a-31e9-48be-a637-7e3c02e74df4)
+![image](https://github.com/Dref360/shared-science/assets/8976546/b63e46aa-0665-4cdc-a3b4-d9567059fc06)
