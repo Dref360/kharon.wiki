@@ -1,1 +1,2 @@
 * Random Cluster name: https://pypi.org/project/names-generator/
+* Bastion Host: https://www.strongdm.com/what-is/bastion-host#:~:text=A%20bastion%20host%20is%20a,to%20reduce%20their%20attack%20surface.
